@@ -1,63 +1,72 @@
-# Customer Behavior Analysis | Data Analytics Project
+# Customer Behavior Analysis | End-to-End Data Analytics Project
 
-## 1. Project Overview
+## 📌 Project Overview
 
-An end-to-end Data Analytics project focused on analyzing customer purchasing behavior, identifying shopping patterns, and generating meaningful business insights using Python, SQL, PostgreSQL, and Power BI.
+An end-to-end Data Analytics project focused on understanding customer purchasing behavior, identifying shopping patterns, and uncovering meaningful business insights using Python, SQL, PostgreSQL, and Power BI.
 
-**Objective:** To understand customer preferences, purchasing trends, subscription patterns, and sales performance to support data-driven business decisions.
+The objective is to analyze customer preferences, purchasing trends, subscription patterns, and sales performance to support data-driven business decisions.
 
-## 2. Dataset
+## 📊 Dataset
 
-The project uses a Customer Shopping Behavior dataset containing customer demographics, product categories, purchase amounts, discounts, subscription status, shipping preferences, and customer reviews.
+The dataset contains customer demographics, purchasing details, product categories, discounts, subscription status, shipping preferences, and customer reviews.
 
-## 3. Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - **Python:** Data analysis and preprocessing
 - **Pandas:** Data manipulation and cleaning
 - **Jupyter Notebook:** Exploratory Data Analysis (EDA)
-- **PostgreSQL & pgAdmin 4:** Database storage and management
-- **SQL:** Business queries and customer analysis
-- **Power BI:** Interactive dashboard and data visualization
+- **PostgreSQL & pgAdmin 4:** Database management
+- **SQL:** Business analysis and querying
+- **Power BI:** Interactive dashboards and data visualization
+- **Gamma AI:** Project presentation
 
-## 4. Project Workflow
+## 🔄 Project Workflow
 
 1. **Data Loading:** Imported the CSV dataset into Python using Pandas.
-2. **EDA:** Explored data distributions, patterns, and summary statistics.
+2. **Exploratory Data Analysis:** Analyzed data distributions, patterns, and summary statistics.
 3. **Data Cleaning:** Handled missing values, renamed columns, and performed data transformations.
-4. **SQL Analysis:** Loaded cleaned data into PostgreSQL and performed business-related SQL queries.
-5. **Dashboard Development:** Built an interactive Power BI dashboard to visualize customer behavior, sales, revenue, and subscription trends.
+4. **SQL Analysis:** Loaded the cleaned dataset into PostgreSQL and executed business-driven SQL queries.
+5. **Dashboard Development:** Created an interactive Power BI dashboard to visualize customer behavior, revenue, sales, and subscription trends.
+6. **Reporting & Presentation:** Prepared a project report and presentation to communicate findings and business insights.
 
-## 5. Dashboard Highlights
+## 📈 Dashboard Highlights
 
-The Power BI dashboard includes:
 - Total Customers
 - Average Purchase Amount
 - Average Review Rating
-- Subscription Status Analysis
-- Revenue and Sales by Category
+- Customer Subscription Analysis
+- Revenue and Sales by Product Category
 - Revenue and Sales by Age Group
+- Interactive filters for Gender, Category, Subscription Status, and Shipping Type
 
-Interactive filters for Gender, Category, Subscription Status, and Shipping Type.
+## 💡 Key Business Insights
 
-## 6. Key Insights
-
-- Clothing generates the highest revenue among the analyzed categories.
-- 27% of customers have subscriptions.
+- Clothing contributes the highest revenue among the analyzed product categories.
+- 27% of customers have subscriptions, while 73% are non-subscribers.
 - The average purchase amount is $59.76.
 - The average customer review rating is 3.75.
-- Customer age groups show different sales and revenue contributions.
+- Different age groups contribute differently to sales and revenue.
 
-## 7. How to Run
+## 📁 Project Deliverables
 
-1. Download or clone this repository.
-2. Install Python and the required libraries: `pandas`, `sqlalchemy`, and `psycopg2-binary`.
-3. Open the Jupyter Notebook and run the cells.
-4. Set up PostgreSQL and load the cleaned dataset into your database.
+- **CSV:** Original customer shopping dataset.
+- **IPYNB:** Python notebook containing data cleaning and EDA.
+- **SQL:** PostgreSQL queries for business analysis.
+- **PBIX:** Interactive Power BI dashboard.
+- **PPTX:** Project presentation created using Gamma AI.
+
+## ▶️ How to Run
+
+1. Clone or download this repository.
+2. Install the required Python libraries: `pandas`, `sqlalchemy`, and `psycopg2-binary`.
+3. Open the Jupyter Notebook and execute the cells.
+4. Set up PostgreSQL and load the cleaned dataset into the database.
 5. Execute the SQL queries using pgAdmin 4.
-6. Open the `.pbix` file in Power BI Desktop to explore the interactive dashboard.
+6. Open the Power BI `.pbix` file using Power BI Desktop.
+7. View the project presentation using Microsoft PowerPoint.
 
-## 8. Conclusion
+## 🎯 Conclusion
 
-This project demonstrates practical experience in the end-to-end data analytics process, from data cleaning and exploratory analysis to SQL querying and interactive dashboard development.
+This project demonstrates practical experience in the complete data analytics lifecycle, from data preprocessing and exploratory analysis to SQL-based business analysis, interactive dashboard development, and insight presentation.
 
-**Skills:** Python | SQL | PostgreSQL | Pandas | EDA | Power BI | Data Visualization | Business Analysis
+**Skills Demonstrated:** Python | SQL | PostgreSQL | Pandas | EDA | Power BI | Data Visualization | Business Intelligence | Analytical Thinking
